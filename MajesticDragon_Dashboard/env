@@ -1,0 +1,6 @@
+# ===== REQUIRED: set these to your own DBs =====
+PG_URI=postgresql+psycopg2://postgres:050813@localhost:5432/personalized_learning_db
+PG_SCHEMA=public  
+
+MONGO_URI=mongodb://localhost:27017
+MONGO_DB=learning_analytics_db
